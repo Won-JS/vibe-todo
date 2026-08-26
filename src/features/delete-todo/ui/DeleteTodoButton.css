@@ -1,0 +1,29 @@
+.delete-todo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-subtle);
+  opacity: 1;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.delete-todo:hover {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.delete-todo:active {
+  color: var(--danger-hover);
+}
+
+@media (min-width: 640px) {
+  .delete-todo {
+    opacity: 0;
+  }
+}

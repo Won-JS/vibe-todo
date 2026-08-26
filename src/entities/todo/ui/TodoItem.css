@@ -1,0 +1,15 @@
+.todo-item {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  word-break: break-word;
+  color: var(--text);
+  transition: color 0.2s ease;
+}
+
+.todo-item--done {
+  color: var(--text-subtle);
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+}

@@ -1,0 +1,36 @@
+4.2.2
+1.
+ 할일추가, 완료, 삭제 기능이 있는 깔끔한 Todo앱을 만들어 줘.
+Vibe로 React+TypeScript프로젝트를 생성하고, 기본적인 할 일 관리기능을 구현 해줘.
+디자인은 심플하고 모던하게 만들어 줘.
+
+
+2.
+할 일 데이터를 LocalStorage에 저장해서, 새로고침 해도 데이터가 유지 되게 해줘.
+할일을 추가, 완료, 삭제할 때마다 자동으로 LocalStorage에 저장되어야 해.
+
+
+3.
+이 앱을 PWA로 만들어 줘.
+vibe-plugin-pwa를 사용해서 홈 화면에 설치할 수 있게 설정해 줘.
+앱 이름은 'Vibe Todo', 테마색상은 자유롭게 설정해 줘.
+아이콘도 간단하게 생성해 줘.
+
+---------------------------
+github  주소
+https://github.com/Won-JS/vibe-todo.git
+
+-----------
+echo "# vibe-todo" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Won-JS/vibe-todo.git
+git push -u origin main
+----------------
+
+git remote add origin https://github.com/Won-JS/vibe-todo.git
+git branch -M main
+git push -u origin main
+-------------------------------------------
